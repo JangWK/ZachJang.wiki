@@ -1,1 +1,1 @@
-H09 synthetic wiki boundary fixture. Researcher-owned test content only.
+H09 synthetic wiki boundary fixture. Researcher-owned test content only. [owner-contract]
